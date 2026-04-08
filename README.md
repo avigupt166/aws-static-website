@@ -106,19 +106,19 @@ http://my-static-website-avi123.s3-website-us-east-1.amazonaws.com
 ## 📸 Screenshots
 
 ### 1. Static Website Hosting Enabled
-screenshots/static-hosting-enabled.png
+Screenshots/static-hosting-enabled.png
 
 ### 2. index.html Uploaded
-screenshots/index-file-uploaded.png
+Screenshots/index-file-uploaded.png
 
 ### 3. Public Access Enabled (ACL Method)
-screenshots/make-public-acl.png
+Screenshots/make-public-acl.png
 
 ### 4. Public Access Success Confirmation
-screenshots/make-public-success.png
+Screenshots/make-public-success.png
 
 ### 5. Website Live Output
-screenshots/website-live.png
+Screenshots/website-live.png
 
 
 ---
